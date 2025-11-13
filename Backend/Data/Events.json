@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "tech fest",
+    "date": "2025-08-30"
+  },
+  {
+    "id": 2,
+    "name": "holi",
+    "date": "2025-08-31"
+  },
+  {
+    "id": 3,
+    "name": "diwali",
+    "date": "2025-08-04"
+  },
+  {
+    "id": 4,
+    "name": "cultural",
+    "date": "2025-08-09"
+  },
+  {
+    "id": 5,
+    "name": "Happiness",
+    "date": "2025-08-12"
+  }
+]
